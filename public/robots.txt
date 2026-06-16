@@ -1,0 +1,2 @@
+User-agent: *
+Allow: /nova-industrial-landing/
